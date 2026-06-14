@@ -1,0 +1,21 @@
+{
+  "experiment_id": "demo-smoke-test",
+  "started_at": 1725000000.0,
+  "finished_at": 1725000002.5699985,
+  "sample_count": 60,
+  "point_counts": {
+    "1": 12,
+    "2": 12,
+    "3": 12,
+    "4": 12,
+    "5": 12
+  },
+  "phase_counts": {
+    "settle": 15,
+    "sample": 45
+  },
+  "settle_time": 0.5,
+  "sample_time": 1.0,
+  "pause_time": 0.2,
+  "output": "data/demo/calibration_samples.manifest.jsonl"
+}
